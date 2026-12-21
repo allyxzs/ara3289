@@ -1,0 +1,33 @@
+{
+ "n": 3289,
+ "name": "Tool Sharpening Quote Builder",
+ "function": "builds an honest tool sharpening quote from materials, bench time and margin",
+ "palette": "#60a5fa",
+ "layout": "pilltop",
+ "port": 32890,
+ "defaults": [
+  96.0,
+  0.83,
+  35.0,
+  30.0
+ ],
+ "result": [
+  162.56,
+  29.05,
+  125.05,
+  81.28
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"66\" width=\"88\" height=\"26\" rx=\"8\" fill=\"#60a5fa\"/><path d=\"M28 50 L92 22\" stroke=\"#60a5fa\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
